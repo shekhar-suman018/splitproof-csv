@@ -1,0 +1,4 @@
+customer,plan,months,churn
+A,monthly,2,yes
+B,annual,9,no
+C,annual,9,no
